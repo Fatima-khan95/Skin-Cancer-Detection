@@ -1,0 +1,15 @@
+@'
+.venv/
+venv/
+__pycache__/
+node_modules/
+dist/
+.ipynb_checkpoints/
+*.npy
+*.npz
+.env
+.env.*
+dataset/
+datasets/
+train-image/
+'@ | Set-Content -Path .gitignore -Encoding ascii

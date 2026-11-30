@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+node_modules/
+dist/
+*.npy
+*.npz
+.env
+.env.*
+dataset/
+datasets/
+train-image/
+.ipynb_checkpoints/
